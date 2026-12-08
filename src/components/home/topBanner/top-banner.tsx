@@ -30,7 +30,7 @@ const banners: BannerSlide[] = [
     subtitle: "Exclusive Benefits",
     description:
       "Whatever you're waiting for, make the most of every account benefit.",
-    image: "/banners/banner-1.jpg",
+    image: "/banners/banner-01.jpg",
     buttonText: "Sign In",
     buttonLink: "/login",
   },
@@ -40,7 +40,7 @@ const banners: BannerSlide[] = [
     subtitle: "New Arrivals",
     description:
       "Explore trending products and find something made for you.",
-    image: "/banners/banner-2.jpg",
+    image: "/banners/banner-02.jpg",
     buttonText: "Shop Now",
     buttonLink: "/products",
   },
@@ -50,7 +50,7 @@ const banners: BannerSlide[] = [
     subtitle: "Special Offers",
     description:
       "Find amazing products at prices you'll love.",
-    image: "/banners/banner-3.jpg",
+    image: "/banners/banner-03.jpg",
     buttonText: "Explore Deals",
     buttonLink: "/deals",
   },
