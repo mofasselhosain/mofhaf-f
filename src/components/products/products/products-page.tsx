@@ -34,6 +34,7 @@ import { ProductSort, type SortOption } from "./product-sort";
 import { ProductQuickView } from "./productQuickView";
 import { toast } from "sonner";
 import { useCart } from "@/context/cart-context";
+import Link from "next/link";
 
 const categories = [
   "Electronics",
@@ -357,9 +358,10 @@ const { addToCart } = useCart();
 
         {/* Breadcrumb */}
         <div className="mb-5 flex items-center gap-2 text-xs text-muted-foreground sm:text-sm">
-          <span>Home</span>
+          <Link href={"/"}><span>Home</span></Link>
           <span>/</span>
-          <span className="font-medium text-foreground">Products</span>
+          <Link href={"/product"}> <span className="font-medium text-foreground">Products</span></Link>
+          {/* <span className="font-medium text-foreground">Products</span> */}
         </div>
 
         {/* Heading */}

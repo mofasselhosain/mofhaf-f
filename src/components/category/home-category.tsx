@@ -42,42 +42,42 @@ const categories = [
     count: "Explore collection",
     image:
       "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=500&auto=format&fit=crop&q=80",
-    href: "/categories/womens-clothing",
+    href: "/category/womens-clothing",
   },
   {
     name: "Men's Clothing",
     count: "Modern essentials",
     image:
       "https://images.unsplash.com/photo-1516257984-b1b4d707412e?w=500&auto=format&fit=crop&q=80",
-    href: "/categories/mens-clothing",
+    href: "/category/mens-clothing",
   },
   {
     name: "Toys & Games",
     count: "Fun for everyone",
     image:
       "https://images.unsplash.com/photo-1558060370-d644479cb6f7?w=500&auto=format&fit=crop&q=80",
-    href: "/categories/toys-games",
+    href: "/category/toys-games",
   },
   {
     name: "Beauty & Health",
     count: "Everyday care",
     image:
       "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=500&auto=format&fit=crop&q=80",
-    href: "/categories/beauty-health",
+    href: "/category/beauty-health",
   },
   {
     name: "Furniture",
     count: "Make home beautiful",
     image:
       "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=500&auto=format&fit=crop&q=80",
-    href: "/categories/furniture",
+    href: "/category/furniture",
   },
   {
     name: "Shoes",
     count: "Step into style",
     image:
       "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&auto=format&fit=crop&q=80",
-    href: "/categories/shoes",
+    href: "/category/shoes",
   },
 ];
 
@@ -97,7 +97,7 @@ export default function MofhafCategorySection() {
           </div>
 
           <Button  variant="outline" className="rounded-full">
-            <Link href="/categories">
+            <Link href="/category">
               View all <ArrowRight className="ml-2 size-4" />
             </Link>
           </Button>

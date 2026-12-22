@@ -24,10 +24,9 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
-import { Badge } from "@/components/ui/badge";
+
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Separator } from "@/components/ui/separator";
-// import { SecondHeader } from "./secondHeader";
 import AuthDialog from "@/components/auth/auth-dialog";
 import { useGetMe, useLogout } from "@/hooks";
 import { toast } from "@/components/ui/toast";
@@ -96,8 +95,7 @@ type CartItem = {
 export default function MofhafHeader() {
    const { cartCount:cartCountLS, isHydrated } = useCart();
   const router = useRouter();
-// const {data,isLoading}= useGetMe()
-// console.log(data)
+
   const dashboardRoute: Record<UserRole, string> = {
     SUPER_ADMIN: "/super_admin",
     ADMIN: "/admin",
@@ -129,12 +127,16 @@ export default function MofhafHeader() {
 
   function submitSearch() {
     const keyword = query.trim();
+    console.log(keyword)
 
     if (!keyword) return;
 
     setSearchOpen(false);
     router.push(`/search?q=${encodeURIComponent(keyword)}`);
+    // router.push(`/search?q=${encodeURIComponent(keyword)}`);
   }
+
+
 
   function changeLanguage(code: string, selectedCountry: string) {
     setLocale(code);
@@ -249,7 +251,8 @@ console.log(userData)
                 {categories.map((category) => (
                   <Link
                     key={category.slug}
-                    href={`/categories/${category.slug}`}
+                    href={`/category/${category.slug}`}
+                    // href={`/catego/${category.slug}`}
                     className="rounded-md px-3 py-2 text-sm hover:bg-teal-500 hover:text-white hover:p-2 hover:rounded-full"
                   >
                     {category.name}
@@ -303,14 +306,14 @@ console.log(userData)
           <DropdownMenuContent align="start" className="w-56">
             {categories.map((category) => (
               <DropdownMenuItem key={category.slug} >
-                <Link href={`/categories/${category.slug}`}>
+                <Link href={`/category/${category.slug}`}>
                   {category.name}
                 </Link>
               </DropdownMenuItem>
             ))}
 
             <DropdownMenuItem >
-              <Link href="/categories">
+              <Link href="/category">
                 View all categories
               </Link>
             </DropdownMenuItem>
@@ -383,7 +386,8 @@ console.log(userData)
                       type="button"
                       onClick={() => {
                         setSearchOpen(false);
-                        router.push(`/products/${product.slug}`);
+                        router.push(`/product`);
+                        // router.push(`/product/${product.slug}`);
                       }}
                       className="flex w-full items-center gap-3 px-4 py-3 text-left text-sm hover:bg-accent"
                     >
