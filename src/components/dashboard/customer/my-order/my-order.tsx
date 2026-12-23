@@ -242,8 +242,8 @@ export default function CustomerOrdersPage() {
         </div>
 
         <Button  className="w-full gap-2 sm:w-auto">
-          <Link href="/products">
-            <ShoppingBag className="h-4 w-4" />
+          <Link href="/product">
+            <ShoppingBag className="h-4  w-4" />
             Continue Shopping
             <ArrowUpRight className="h-4 w-4" />
           </Link>
@@ -508,7 +508,7 @@ export default function CustomerOrdersPage() {
             Showing {filteredOrders.length} of {orders.length} orders
           </span>
           <Button variant="outline" size="sm" >
-            <Link href="/products">
+            <Link href="/product">
               Explore Products
             </Link>
           </Button>

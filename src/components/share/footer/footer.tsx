@@ -24,27 +24,27 @@ import { BsInstagram, BsYoutube } from "react-icons/bs";
 import { LiaLinkedin } from "react-icons/lia";
 
 const shopLinks = [
-  { label: "All Products", href: "/products" },
-  { label: "New Arrivals", href: "/products?sort=newest" },
-  { label: "Best Sellers", href: "/products?sort=popular" },
-  { label: "Featured Products", href: "/products?featured=true" },
-  { label: "Special Offers", href: "/offers" },
+  { label: "All Products", href: "/product" },
+  { label: "New Arrivals", href: "/product" },
+  { label: "Best Sellers", href: "/products" },
+  { label: "Featured Products", href: "/product" },
+  { label: "Special Offers", href: "/" },
 ];
 
 const companyLinks = [
-  { label: "About MOFHAF", href: "/about" },
-  { label: "Our Story", href: "/about#story" },
-  { label: "Contact Us", href: "/contact" },
-  { label: "Careers", href: "/careers" },
-  { label: "Become a Seller", href: "/become-a-seller" },
+  { label: "About MOFHAF", href: "/" },
+  { label: "Our Story", href: "/" },
+  { label: "Contact Us", href: "/" },
+  { label: "Careers", href: "/" },
+  { label: "Become a Seller", href: "/" },
 ];
 
 const supportLinks = [
-  { label: "Help Center", href: "/help" },
-  { label: "Frequently Asked Questions", href: "/faq" },
-  { label: "Track Your Order", href: "/track-order" },
-  { label: "Shipping Information", href: "/shipping" },
-  { label: "Returns & Refunds", href: "/returns" },
+  { label: "Help Center", href: "/" },
+  { label: "Frequently Asked Questions", href: "/" },
+  { label: "Track Your Order", href: "/" },
+  { label: "Shipping Information", href: "/" },
+  { label: "Returns & Refunds", href: "/" },
 ];
 
 const socialLinks = [
@@ -283,7 +283,7 @@ export default function Footer() {
             <p className="mt-3 text-xs font-bold leading-5 text-neutral-500">
               By subscribing, you agree to our{" "}
               <Link
-                href="/privacy-policy"
+                href="/"
                 className="text-teal-400 underline hover:text-teal-300"
               >
                 Privacy Policy
@@ -353,7 +353,7 @@ export default function Footer() {
           </div>
 
           <Link
-            href="/contact"
+            href="/"
             className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-teal-400 transition-colors hover:text-teal-300"
           >
             Contact our team
@@ -374,21 +374,21 @@ export default function Footer() {
             className="flex flex-wrap items-center justify-center gap-x-5 gap-y-3 text-xs font-bold text-neutral-500"
           >
             <Link
-              href="/privacy-policy"
+              href="/"
               className="font-bold transition-colors hover:text-white"
             >
               Privacy Policy
             </Link>
 
             <Link
-              href="/terms"
+              href="/"
               className="font-bold transition-colors hover:text-white"
             >
               Terms & Conditions
             </Link>
 
             <Link
-              href="/cookies"
+              href="/"
               className="font-bold transition-colors hover:text-white"
             >
               Cookie Policy

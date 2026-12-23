@@ -16,46 +16,46 @@ export const adminRoutes = [
         title: "Products",
         url: `${prefix}/products`,
       },
-      {
-        title: "Category",
-        url: `${prefix}/categories`,
-      },
-      {
-        title: "Brands",
-        url: `${prefix}/brands`,
-      },
-      {
-        title: "Inventory",
-        url: `${prefix}/inventory`,
-      },
-      {
-        title: "Customer",
-        url: `${prefix}/customer`,
-      },
-      {
-        title: "Payments",
-        url: `${prefix}/payments`,
-      },
-      {
-        title: "Coupons",
-        url: `${prefix}/coupons-discount`,
-      },
-      {
-        title: "Promotions",
-        url: `${prefix}/promotions`,
-      },
-      {
-        title: "Reviews",
-        url: `${prefix}/reviews`,
-      },
-      {
-        title: "Support",
-        url: `${prefix}/support`,
-      },
-      {
-        title: "Staff Management",
-        url: `${prefix}/staff-management`,
-      },
+      // {
+      //   title: "Category",
+      //   url: `${prefix}/categories`,
+      // },
+      // {
+      //   title: "Brands",
+      //   url: `${prefix}/brands`,
+      // },
+      // {
+      //   title: "Inventory",
+      //   url: `${prefix}/inventory`,
+      // },
+      // {
+      //   title: "Customer",
+      //   url: `${prefix}/customer`,
+      // },
+      // {
+      //   title: "Payments",
+      //   url: `${prefix}/payments`,
+      // },
+      // {
+      //   title: "Coupons",
+      //   url: `${prefix}/coupons-discount`,
+      // },
+      // {
+      //   title: "Promotions",
+      //   url: `${prefix}/promotions`,
+      // },
+      // {
+      //   title: "Reviews",
+      //   url: `${prefix}/reviews`,
+      // },
+      // {
+      //   title: "Support",
+      //   url: `${prefix}/support`,
+      // },
+      // {
+      //   title: "Staff Management",
+      //   url: `${prefix}/staff-management`,
+      // },
     ],
   },
   {

@@ -49,7 +49,7 @@ export default function CartPage() {
         </p>
 
         <Button  className="mt-6">
-          <Link href="/products">Continue Shopping</Link>
+          <Link href="/product">Continue Shopping</Link>
         </Button>
       </div>
     );

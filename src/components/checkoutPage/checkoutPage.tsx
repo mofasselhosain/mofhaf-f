@@ -173,7 +173,7 @@ export default function CheckoutPage() {
             <p className="font-semibold">
               Total: ৳{total.toLocaleString("en-BD")}
             </p>
-            <Button asChild className="w-full">
+            <Button  className="w-full">
               <Link href="/">Continue Shopping</Link>
             </Button>
           </CardContent>

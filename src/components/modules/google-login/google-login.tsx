@@ -57,6 +57,7 @@ export default function GoogleLoginComponent() {
     <GoogleLogin
       theme="outline"
       shape="pill"
+    size="medium"
       text="continue_with"
       onSuccess={handleGoogleSuccess}
       onError={handleGoogleError}
